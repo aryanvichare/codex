@@ -1981,6 +1981,7 @@ dependencies = [
  "codex-core-plugins",
  "codex-exec-server",
  "codex-extension-api",
+ "codex-fun-extension",
  "codex-external-agent-migration",
  "codex-external-agent-sessions",
  "codex-features",
@@ -3011,6 +3012,23 @@ dependencies = [
  "codex-tools",
  "codex-utils-absolute-path",
  "pretty_assertions",
+ "serde_json",
+ "tokio",
+]
+
+[[package]]
+name = "codex-fun-extension"
+version = "0.0.0"
+dependencies = [
+ "codex-core",
+ "codex-extension-api",
+ "codex-protocol",
+ "codex-tools",
+ "codex-utils-output-truncation",
+ "pretty_assertions",
+ "rand 0.9.3",
+ "schemars",
+ "serde",
  "serde_json",
  "tokio",
 ]
