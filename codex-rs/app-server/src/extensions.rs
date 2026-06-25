@@ -93,6 +93,7 @@ where
             orchestrator_skills_enabled: config.orchestrator_skills_enabled,
         },
     );
+    codex_fun_extension::install(&mut builder);
     Arc::new(builder.build())
 }
 

@@ -50,6 +50,7 @@ members = [
     "execpolicy-legacy",
     "ext/connectors",
     "ext/extension-api",
+    "ext/fun",
     "ext/goal",
     "ext/guardian",
     "ext/image-generation",
@@ -177,6 +178,7 @@ codex-exec-server-protocol = { path = "exec-server-protocol" }
 codex-exec-server = { path = "exec-server" }
 codex-execpolicy = { path = "execpolicy" }
 codex-extension-api = { path = "ext/extension-api" }
+codex-fun-extension = { path = "ext/fun" }
 codex-goal-extension = { path = "ext/goal" }
 codex-guardian = { path = "ext/guardian" }
 codex-image-generation-extension = { path = "ext/image-generation" }
